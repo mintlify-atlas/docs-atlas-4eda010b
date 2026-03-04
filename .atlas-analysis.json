@@ -1,0 +1,147 @@
+{
+  "projectType": "saas",
+  "projectName": "AutoGPT",
+  "projectDescription": "Build, deploy, and manage continuous AI agents that automate complex workflows",
+  "theme": "sequoia",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#7C3AED",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Platform",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "what-is-autogpt-platform"
+            ]
+          },
+          {
+            "group": "Building Agents",
+            "pages": [
+              "building/create-agent",
+              "building/edit-agent",
+              "building/agent-blocks",
+              "building/delete-agent"
+            ]
+          },
+          {
+            "group": "Marketplace",
+            "pages": [
+              "marketplace/overview",
+              "marketplace/download-agent",
+              "marketplace/submit-agent"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/oauth-guide",
+              "integrations/available-integrations"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/setup",
+              "advanced/block-sdk",
+              "advanced/ollama",
+              "advanced/self-hosting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Classic",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "classic/introduction",
+              "classic/forge",
+              "classic/benchmark"
+            ]
+          },
+          {
+            "group": "Setup",
+            "pages": [
+              "classic/setup/installation",
+              "classic/setup/docker",
+              "classic/setup/for-developers"
+            ]
+          },
+          {
+            "group": "Usage",
+            "pages": [
+              "classic/usage/configuration",
+              "classic/usage/cli",
+              "classic/usage/testing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "REST API",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/agents",
+              "api/executions",
+              "api/marketplace"
+            ]
+          },
+          {
+            "group": "WebSocket API",
+            "pages": [
+              "api/websocket/overview",
+              "api/websocket/events"
+            ]
+          },
+          {
+            "group": "Blocks",
+            "pages": [
+              "api/blocks/overview",
+              "api/blocks/basic",
+              "api/blocks/ai",
+              "api/blocks/integrations"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Visual workflow builder for creating AI agents",
+    "200+ pre-built blocks for AI, integrations, and automation",
+    "Agent marketplace for sharing and discovering workflows",
+    "OAuth integrations with popular services",
+    "Self-hosted or cloud-hosted deployment options",
+    "Real-time execution monitoring and analytics",
+    "Block SDK for custom functionality",
+    "AutoGPT Classic - standalone agent framework"
+  ],
+  "publicApiSurface": [
+    "POST /api/v1/agents - Create agent",
+    "GET /api/v1/agents - List agents",
+    "POST /api/v1/agents/{id}/execute - Execute agent",
+    "GET /api/v1/executions/{id} - Get execution status",
+    "GET /api/v1/marketplace - Browse marketplace",
+    "WS /api/v1/ws - WebSocket connection",
+    "Block: AI Text Generator",
+    "Block: AI Image Generator",
+    "Block: HTTP Request",
+    "Block: Data Transformer",
+    "Integration: GitHub OAuth",
+    "Integration: Discord",
+    "Integration: Google Drive",
+    "CLI: ./run agent start",
+    "CLI: ./run benchmark"
+  ]
+}
